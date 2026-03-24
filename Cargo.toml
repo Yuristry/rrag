@@ -1,0 +1,41 @@
+[package]
+name = "rrag"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Rig 核心框架
+rig-core = "0.2"
+
+# 异步运行时
+tokio = { version = "1", features = ["full"] }
+
+# 序列化支持
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# 错误处理
+anyhow = "1"
+thiserror = "1"
+
+# 日志和追踪
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# UUID 生成
+uuid = { version = "1", features = ["v4"] }
+
+# 向量数据库客户端 (Qdrant)
+qdrant-client = "1"
+
+# HTTP 客户端
+reqwest = { version = "0.11", features = ["json"] }
+
+# 文档处理
+pdf = "0.9"
+pulldown-cmark = "0.9"
+
+
+
+# 环境变量加载
+dotenvy = "0.15"
